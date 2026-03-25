@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # MGI-Net: Materials Genome Intelligence Network
 
 物理感知的扩散模型用于晶体生长逆向设计
@@ -221,4 +220,4 @@ model = DiTModel(
 =======
 # MGI-Net
 Physics-aware generative framework MGI-Net for mullite whisker discovery under experimental data scarcity. Anchored to thermodynamics and kinetics.
->>>>>>> 19afd946e0f4ba6ca7c438ef9cbea02f760a78a2
+
