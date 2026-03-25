@@ -1,0 +1,28 @@
+# MGI-Net Requirements
+# 物理感知的扩散模型用于晶体生长逆向设计
+
+# 深度学习框架
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 科学计算
+numpy>=1.24.0
+scipy>=1.10.0
+
+# 图像处理
+opencv-python>=4.7.0
+Pillow>=9.5.0
+
+# SAM 2 (可选，用于实例分割)
+# git+https://github.com/facebookresearch/segment-anything-2.git
+
+# 可视化
+matplotlib>=3.7.0
+
+# 工具
+tqdm>=4.65.0
+scikit-learn>=1.2.0
+
+# Jupyter (可选，用于交互式分析)
+# jupyter
+# ipywidgets
